@@ -1,6 +1,6 @@
 # Hello World
 
-A simpel Python script that greets the world.
+A simple Python script that greets the world.
 
 ## Usage
 
@@ -10,6 +10,6 @@ python hello.py
 
 ## Features
 
-- Prints a freindly greeting
+- Prints a friendly greeting
 - Easy to run
-- No dependancies required
+- No dependencies required
